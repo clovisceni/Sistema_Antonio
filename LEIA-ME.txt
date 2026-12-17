@@ -1,0 +1,29 @@
+ANTÔNIO DISTRIBUIÇÃO | GESTÃO DE PEDIDOS
+
+COMO ABRIR
+1. Copie esta pasta para um local permanente no computador do Antônio.
+2. Abra o arquivo index.html com dois cliques.
+3. Se necessário, escolha Microsoft Edge ou Google Chrome.
+4. Use sempre o mesmo navegador e perfil para encontrar os registros salvos.
+
+O sistema funciona sem internet e não precisa ser instalado. Os dados ficam
+armazenados no navegador deste computador. Não limpe os dados do navegador
+sem antes baixar uma cópia de segurança na tela Ajustes.
+
+PARA GUARDAR OU TRANSFERIR OS DADOS
+Na tela Ajustes, escolha “Baixar cópia” e guarde o arquivo JSON em outro local,
+como um pendrive. Para recuperar, abra o sistema e escolha “Restaurar cópia”.
+Restaurar uma cópia substitui os registros que estiverem salvos no navegador.
+
+CONTEÚDO INICIAL
+O cadastro começa com os 23 produtos e os preços da planilha recebida. Os
+clientes não foram importados, pois a aba de clientes estava vazia.
+
+REGRAS DO PEDIDO
+- Vendido = quantidade enviada menos quantidade devolvida.
+- Total = quantidade vendida multiplicada pelo preço unitário.
+- Comissão padrão: 30% até 30 peças vendidas; 35% acima de 30 peças.
+- Os percentuais podem ser ajustados na tela Ajustes.
+
+O sistema não sincroniza dados entre computadores. Para compartilhar os dados,
+faça uma cópia de segurança e restaure-a no outro computador.
